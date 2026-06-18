@@ -713,8 +713,6 @@ Step 6 — Restore CORE1
   CORE1(config-if)# no shutdown    → CORE1 preempts back to active ✅
 ```
 
-> 🏆 \*\*This is the money screenshot for your portfolio.\*\* It proves the transit switch eliminates the single-core point of failure.
-
 \---
 
 ## ✅ Final Verification
@@ -824,10 +822,9 @@ Real enterprise AAA.
 
 <div align="center">
 
-## 🏆 Why This is the Portfolio Centerpiece
-
-This lab integrates **everything** and solves a real design problem
+## 🏆 This lab integrates **everything** and solves a real design problem
 *(single-core edge isolation)* with a transit switch
+
 
 |Domain|Skills Demonstrated|
 |-|-|
