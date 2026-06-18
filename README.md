@@ -6,9 +6,7 @@
 
 `3-Tier Hierarchy` · `HSRP` · `Transit Switch` · `EtherChannel` · `ASA Edge` · `DMZ` · `AnyConnect VPN` · `RADIUS (Kali)`
 
-!\[Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)
-!\[Linux](https://img.shields.io/badge/Kali\_Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)
-!\[Status](https://img.shields.io/badge/Status-Working-success?style=for-the-badge)
+
 
 *A complete enterprise network built and validated in PNetLab — from the internet edge down to the access ports.*
 
